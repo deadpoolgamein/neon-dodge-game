@@ -1,0 +1,8 @@
+{
+  "appId": "com.syndeepx.neondodge",
+  "appName": "Neon Dodge",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
